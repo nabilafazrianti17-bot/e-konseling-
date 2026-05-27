@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Konseling | Layanan Konseling Online Aman & Profesional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        // Konfigurasi Kustom Tailwind untuk animasi halus
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <nav class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-9 h-9 bg-indigo-600 rounded-xl flex items-center justify-center text-white shadow-md shadow-indigo-200">
+                        <i class="fa-solid fa-headset text-lg"></i>
+                    </div>
+                    <span class="font-bold text-xl text-gray-900 tracking-tight">E-Konseling</span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium text-sm">
+                    <a href="#home" class="text-indigo-600 hover:text-indigo-700 transition">Beranda</a>
+                    <a href="#alur" class="text-gray-500 hover:text-indigo-600 transition">Cara Kerja</a>
+                    <a href="#keunggulan" class="text-gray-500 hover:text-indigo-600 transition">Keunggulan</a>
+                    <a href="#layanan" class="text-gray-500 hover:text-indigo-600 transition">Pilihan Layanan</a>
+                    <a href="#faq" class="text-gray-500 hover:text-indigo-600 transition">FAQ</a>
+                </div>
+                <div>
+                    <a href="#daftar" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-xl font-semibold text-sm transition-all shadow-sm hover:shadow-indigo-100 block">
+                        Mulai Sesi
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative py-20 lg:py-28 bg-gradient-to-br from-indigo-50 via-white to-purple-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <span class="inline-flex items-center gap-1.5 bg-indigo-100/80 text-indigo-800 text-xs font-semibold px-3 py-1.5 rounded-full uppercase tracking-wider">
+                <span class="w-1.5 h-1.5 rounded-full bg-indigo-600 animate-pulse"></span>
+                Layanan Konseling Online Privat
+            </span>
+            <h1 class="mt-6 text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-950 tracking-tight max-w-4xl mx-auto leading-tight">
+                Curhat Aman, Nyaman, dan Fleksibel – Kapan Saja, Di Mana Saja
+            </h1>
+            <p class="mt-6 text-base sm:text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                Satu langkah lebih dekat untuk menyelesaikan masalahmu bersama konselor profesional tanpa perlu keluar rumah. Cukup gunakan perangkat digital yang kamu miliki saat ini.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#daftar" class="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:shadow-indigo-200 transition-all text-center">
+                    Daftar Konseling Sekarang
+                </a>
+                <a href="#alur" class="w-full sm:w-auto bg-white hover:bg-gray-50 text-gray-700 border border-gray-200 font-bold px-8 py-4 rounded-xl transition-all text-center">
+                    Pelajari Cara Pakai
+                </a>
+            </div>
+        </div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-to-tr from-indigo-200/20 to-purple-200/20 rounded-full blur-3xl -z-10"></div>
+    </section>
+
+    <section id="alur" class="py-20 bg-white border-y border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <h2 class="text-3xl font-bold text-gray-900 tracking-tight sm:text-4xl">Bagaimana Cara Memulainya?</h2>
+                <p class="mt-4 text-base sm:text-lg text-gray-600">Sangat mudah! Kamu tidak perlu menginstal aplikasi baru yang rumit. Cukup ikuti 3 langkah simpel berikut:</p>
+            </div>
+
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 text-center transition-all hover:shadow-md">
+                    <div class="w-12 h-12 bg-indigo-600 text-white rounded-xl flex items-center justify-center font-bold text-lg mx-auto mb-6 shadow-md shadow-indigo-100">1</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Isi Formulir</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Isi data pendaftaran singkat di bagian bawah halaman ini dan tentukan jenis layanan yang kamu butuhkan.</p>
+                </div>
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 text-center transition-all hover:shadow-md">
+                    <div class="w-12 h-12 bg-indigo-600 text-white rounded-xl flex items-center justify-center font-bold text-lg mx-auto mb-6 shadow-md shadow-indigo-100">2</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Konfirmasi Jadwal</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Tim admin kami akan menghubungi kamu lewat WhatsApp untuk mengonfirmasi hari dan jam sesi konsultasi.</p>
+                </div>
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 text-center transition-all hover:shadow-md">
+                    <div class="w-12 h-12 bg-indigo-600 text-white rounded-xl flex items-center justify-center font-bold text-lg mx-auto mb-6 shadow-md shadow-indigo-100">3</div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Mulai Konseling</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Masuk ke ruang obrolan privat (Chat atau Video) yang aman bersama konselor pilihanmu pada waktu yang ditentukan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="keunggulan" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto">
+                <h2 class="text-3xl font-bold text-gray-900 tracking-tight sm:text-4xl">Mengapa Memilih E-Konseling?</h2>
+                <p class="mt-4 text-base sm:text-lg text-gray-600">Sistem layanan kami dioptimalkan sepenuhnya untuk menjaga privasi sekaligus kenyamanan psikologismu.</p>
+            </div>
+
+            <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm flex flex-col justify-between transition-all hover:-translate-y-1">
+                    <div>
+                        <div class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Kerahasiaan Dijamin 100%</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Seluruh data personal dan riwayat percakapan dijaga ketat di bawah sumpah profesi kode etik konselor profesional.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm flex flex-col justify-between transition-all hover:-translate-y-1">
+                    <div>
+                        <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-bolt"></i></div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Praktis & Hemat Waktu</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Selesaikan masalah tanpa harus keluar rumah, terjebak macet, atau antre. Akses langsung dari gawai andalanmu.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm flex flex-col justify-between transition-all hover:-translate-y-1">
+                    <div>
+                        <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-xl flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-heart"></i></div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Pemberdayaan Konseli</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Prinsip layanan kami berfokus pada klien sebagai pusat perubahan. Kami menemanimu menemukan jalan keluar terbaik.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="py-20 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 tracking-tight sm:text-4xl">Pilih Media Konseling Terbaikmu</h2>
+                <p class="mt-4 text-base sm:text-lg text-gray-600">Sesuaikan dengan tingkat kenyamanan personal dan kestabilan sinyal internet di lokasimu.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="border-2 border-indigo-600 rounded-3xl p-8 bg-gradient-to-b from-indigo-50/40 to-white relative overflow-hidden flex flex-col justify-between shadow-sm">
+                    <div class="absolute top-0 right-0 bg-indigo-600 text-white text-xs font-bold px-4 py-1.5 rounded-bl-xl uppercase tracking-wider">Mayoritas Pilihan (66.7%)</div>
+                    <div>
+                        <div class="text-indigo-600 text-4xl mb-4"><i class="fa-regular fa-comments"></i></div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Konseling via Chat</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-8">Pilihan ideal bagi kamu yang merasa lebih lega dan leluasa menuangkan beban emosional lewat baris tulisan teks. Sangat hemat kuota dan aman dari gangguan jaringan buruk.</p>
+                    </div>
+                    <a href="#daftar" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3.5 px-4 rounded-xl text-center transition-all block">
+                        Pilih Jalur Chat
+                    </a>
+                </div>
+
+                <div class="border border-gray-200 rounded-3xl p-8 bg-white flex flex-col justify-between shadow-sm hover:border-gray-300 transition-all">
+                    <div>
+                        <div class="text-purple-600 text-4xl mb-4"><i class="fa-solid fa-video"></i></div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Konseling via Video Call</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-8">Direkomendasikan untuk kamu yang membutuhkan komunikasi dua arah yang lebih mendalam, dinamis, ekspresif, dan ingin bertatap muka secara langsung via ruang virtual.</p>
+                    </div>
+                    <a href="#daftar" class="w-full bg-gray-900 hover:bg-gray-800 text-white font-bold py-3.5 px-4 rounded-xl text-center transition-all block">
+                        Pilih Jalur Video Call
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-12 max-w-3xl mx-auto bg-amber-50 border border-amber-200 rounded-xl p-4 flex items-start space-x-3 text-amber-900 text-xs sm:text-sm">
+                <i class="fa-solid fa-circle-exclamation mt-0.5 text-amber-600 text-base flex-shrink-0"></i>
+                <p class="leading-relaxed">
+                    <strong>Mitigasi Gangguan Jaringan:</strong> Karena masalah kestabilan sinyal kerap menjadi kendala dalam layanan digital, kami menerapkan sistem cadangan otomatis. Jika koneksi video call terputus lebih dari 1 menit akibat cuaca atau jaringan down, konselor akan langsung mengalihkan sesi ke fitur <strong>Chat Teks WhatsApp</strong> agar proses konseling tidak terputus di tengah jalan.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="daftar" class="py-20 bg-gray-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl p-6 sm:p-10 lg:p-12 border border-gray-100">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl font-bold text-gray-900 tracking-tight">Formulir Pengajuan Sesi</h2>
+                    <p class="mt-2 text-sm text-gray-500">Seluruh data yang Anda masukkan terenkripsi secara aman.</p>
+                </div>
+
+                <form onsubmit="handleFormSubmit(event)" class="space-y-6">
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Nama Pengguna (Boleh Pakai Nama Samaran/Inisial)</label>
+                        <input type="text" id="nama" required class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all outline-none" placeholder="Contoh: Rahasia / Anonim">
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">No. WhatsApp Aktif</label>
+                            <input type="tel" id="whatsapp" required class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all outline-none" placeholder="08xxxxxxxxxx">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Metode Sesi Utama</label>
+                            <select id="metode" class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all outline-none bg-white">
+                                <option value="Chat WhatsApp">Konseling via Chat Teks (WhatsApp)</option>
+                                <option value="Video Call (Google Meet)">Konseling via Video Call (Google Meet)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-700 mb-2">Gambaran Masalah atau Keluhan Singkat (Opsional)</label>
+                        <textarea id="keluhan" rows="4" class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all outline-none resize-none" placeholder="Ceritakan secara singkat ganjalan pikiran yang ingin kamu selesaikan bersama konselor..."></textarea>
+                    </div>
+
+                    <div class="flex items-start">
+                        <input id="persetujuan" type="checkbox" required class="h-4 w-4 text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded mt-1 cursor-pointer">
+                        <label for="persetujuan" class="ml-2.5 text-xs text-gray-500 leading-relaxed cursor-pointer select-none">
+                            Saya memberikan persetujuan penuh untuk mengirimkan data ini untuk kebutuhan pengaturan jadwal konseling dan memercayai jaminan asas kerahasiaan data pribadi saya.
+                        </label>
+                    </div>
+
+                    <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-4 rounded-xl transition-all shadow-md hover:shadow-indigo-100 flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-paper-plane text-sm"></i> Kirim & Atur Jadwal Sesi
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-900 tracking-tight text-center mb-12 sm:text-4xl">Pertanyaan yang Sering Diajukan</h2>
+            <div class="space-y-4">
+                <div class="border border-gray-100 bg-gray-50 rounded-2xl overflow-hidden transition-all duration-300">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left font-bold text-gray-900 flex justify-between items-center focus:outline-none gap-4">
+                        <span>Apakah identitas asli saya akan aman saat melakukan proses konseling?</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="px-6 pb-5 text-sm sm:text-base text-gray-600 leading-relaxed border-t border-gray-200/50 pt-3">
+                            Sangat aman. Asas kerahasiaan adalah pilar utama dalam profesi bimbingan dan konseling. Bahkan jika kamu merasa khawatir, kamu diperbolehkan mendaftar menggunakan inisial atau nama samaran tanpa wajib melampirkan kartu identitas resmi apa pun.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="border border-gray-100 bg-gray-50 rounded-2xl overflow-hidden transition-all duration-300">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left font-bold text-gray-900 flex justify-between items-center focus:outline-none gap-4">
+                        <span>Bagaimana mekanisme pelaksanaan konselingnya jika data dikirim?</span>
+                        <i class="fa-solid fa-chevron-down text-gray-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="px-6 pb-5 text-sm sm:text-base text-gray-600 leading-relaxed border-t border-gray-200/50 pt-3">
+                            Setelah mengirim formulir pendaftaran, tim administrasi kami akan mengirimkan tautan undangan privat ruang obrolan obrolan (Room WhatsApp atau Link Google Meet) khusus langsung ke nomor kontak tujuan Anda. Anda tinggal mengeklik tautan tersebut sesuai waktu janji temu yang disepakati.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-950 text-gray-400 py-12 border-t border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center space-x-2 text-white">
+                <div class="w-7 h-7 bg-indigo-500 rounded-lg flex items-center justify-center text-white text-xs">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+                <span class="font-bold tracking-tight text-lg">E-Konseling</span>
+            </div>
+            <p class="text-xs sm:text-sm text-center md:text-left">
+                &copy; 2026 E-Konseling System. Dikembangkan berdasarkan Instrumen Analisis Kebutuhan Nyata.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Logika Interaktif FAQ Akordion (Buka Tutup)
+        function toggleFaq(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('.fa-chevron-down');
+            
+            // Tutup semua faq lainnya terlebih dahulu untuk estetika rapi
+            document.querySelectorAll('#faq .max-h-0').forEach(el => {
+                if(el !== content) {
+                    el.style.maxHeight = null;
+                    el.previousElementSibling.querySelector('.fa-chevron-down').style.transform = 'rotate(0deg)';
+                }
+            });
+
+            if (content.style.maxHeight) {
+                content.style.maxHeight = null;
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                content.style.maxHeight = content.scrollHeight + "px";
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+
+        // Logika Submit Form Simulasi Pengiriman Data
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const name = document.getElementById('nama').value;
+            const method = document.getElementById('metode').value;
+            
+            alert(`Terima kasih, ${name}! Pendaftaran Anda telah tercatat ke dalam sistem dengan pilihan metode: ${method}. Tim admin kami akan segera memverifikasi data dan menghubungi Anda melalui WhatsApp dalam kurun waktu maks 1x24 jam.`);
+            
+            // Reset form otomatis setelah klik oke
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>
