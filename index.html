@@ -7,7 +7,6 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script>
-        // Konfigurasi Kustom Tailwind untuk animasi halus
         tailwind.config = {
             theme: {
                 extend: {
@@ -21,11 +20,11 @@
 </head>
 <body class="bg-gray-50 text-gray-800 font-sans antialiased">
 
-    <nav class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50 transition-all duration-300">
+    <nav class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-16 items-center">
                 <div class="flex items-center space-x-2">
-                    <div class="w-9 h-9 bg-indigo-600 rounded-xl flex items-center justify-center text-white shadow-md shadow-indigo-200">
+                    <div class="w-9 h-9 bg-indigo-600 rounded-xl flex items-center justify-center text-white shadow-md">
                         <i class="fa-solid fa-headset text-lg"></i>
                     </div>
                     <span class="font-bold text-xl text-gray-900 tracking-tight">E-Konseling</span>
@@ -38,7 +37,7 @@
                     <a href="#faq" class="text-gray-500 hover:text-indigo-600 transition">FAQ</a>
                 </div>
                 <div>
-                    <a href="#daftar" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-xl font-semibold text-sm transition-all shadow-sm hover:shadow-indigo-100 block">
+                    <a href="#daftar" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-xl font-semibold text-sm transition-all shadow-sm block">
                         Mulai Sesi
                     </a>
                 </div>
@@ -67,7 +66,6 @@
                 </a>
             </div>
         </div>
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-to-tr from-indigo-200/20 to-purple-200/20 rounded-full blur-3xl -z-10"></div>
     </section>
 
     <section id="alur" class="py-20 bg-white border-y border-gray-100">
@@ -78,18 +76,18 @@
             </div>
 
             <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 text-center transition-all hover:shadow-md">
-                    <div class="w-12 h-12 bg-indigo-600 text-white rounded-xl flex items-center justify-center font-bold text-lg mx-auto mb-6 shadow-md shadow-indigo-100">1</div>
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 text-center">
+                    <div class="w-12 h-12 bg-indigo-600 text-white rounded-xl flex items-center justify-center font-bold text-lg mx-auto mb-6 shadow-md">1</div>
                     <h3 class="text-xl font-bold text-gray-900 mb-3">Isi Formulir</h3>
                     <p class="text-gray-600 text-sm leading-relaxed">Isi data pendaftaran singkat di bagian bawah halaman ini dan tentukan jenis layanan yang kamu butuhkan.</p>
                 </div>
-                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 text-center transition-all hover:shadow-md">
-                    <div class="w-12 h-12 bg-indigo-600 text-white rounded-xl flex items-center justify-center font-bold text-lg mx-auto mb-6 shadow-md shadow-indigo-100">2</div>
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 text-center">
+                    <div class="w-12 h-12 bg-indigo-600 text-white rounded-xl flex items-center justify-center font-bold text-lg mx-auto mb-6 shadow-md">2</div>
                     <h3 class="text-xl font-bold text-gray-900 mb-3">Konfirmasi Jadwal</h3>
                     <p class="text-gray-600 text-sm leading-relaxed">Tim admin kami akan menghubungi kamu lewat WhatsApp untuk mengonfirmasi hari dan jam sesi konsultasi.</p>
                 </div>
-                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 text-center transition-all hover:shadow-md">
-                    <div class="w-12 h-12 bg-indigo-600 text-white rounded-xl flex items-center justify-center font-bold text-lg mx-auto mb-6 shadow-md shadow-indigo-100">3</div>
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 text-center">
+                    <div class="w-12 h-12 bg-indigo-600 text-white rounded-xl flex items-center justify-center font-bold text-lg mx-auto mb-6 shadow-md">3</div>
                     <h3 class="text-xl font-bold text-gray-900 mb-3">Mulai Konseling</h3>
                     <p class="text-gray-600 text-sm leading-relaxed">Masuk ke ruang obrolan privat (Chat atau Video) yang aman bersama konselor pilihanmu pada waktu yang ditentukan.</p>
                 </div>
@@ -105,21 +103,21 @@
             </div>
 
             <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm flex flex-col justify-between transition-all hover:-translate-y-1">
+                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm flex flex-col justify-between">
                     <div>
                         <div class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-shield-halved"></i></div>
                         <h3 class="text-xl font-bold text-gray-900 mb-2">Kerahasiaan Dijamin 100%</h3>
                         <p class="text-gray-600 text-sm leading-relaxed">Seluruh data personal dan riwayat percakapan dijaga ketat di bawah sumpah profesi kode etik konselor profesional.</p>
                     </div>
                 </div>
-                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm flex flex-col justify-between transition-all hover:-translate-y-1">
+                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm flex flex-col justify-between">
                     <div>
                         <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-bolt"></i></div>
                         <h3 class="text-xl font-bold text-gray-900 mb-2">Praktis & Hemat Waktu</h3>
                         <p class="text-gray-600 text-sm leading-relaxed">Selesaikan masalah tanpa harus keluar rumah, terjebak macet, atau antre. Akses langsung dari gawai andalanmu.</p>
                     </div>
                 </div>
-                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm flex flex-col justify-between transition-all hover:-translate-y-1">
+                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm flex flex-col justify-between">
                     <div>
                         <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-xl flex items-center justify-center text-xl mb-6"><i class="fa-solid fa-heart"></i></div>
                         <h3 class="text-xl font-bold text-gray-900 mb-2">Pemberdayaan Konseli</h3>
@@ -176,10 +174,10 @@
             <div class="bg-white rounded-3xl shadow-xl p-6 sm:p-10 lg:p-12 border border-gray-100">
                 <div class="text-center mb-8">
                     <h2 class="text-3xl font-bold text-gray-900 tracking-tight">Formulir Pengajuan Sesi</h2>
-                    <p class="mt-2 text-sm text-gray-500">Seluruh data yang Anda masukkan terenkripsi secara aman.</p>
+                    <p class="mt-2 text-sm text-gray-500">Seluruh data yang Anda masukkan terenkripsi secara aman langsung ke lembar database admin.</p>
                 </div>
 
-                <form onsubmit="handleFormSubmit(event)" class="space-y-6">
+                <form id="formKonseling" onsubmit="handleFormSubmit(event)" class="space-y-6">
                     <div>
                         <label class="block text-sm font-semibold text-gray-700 mb-2">Nama Pengguna (Boleh Pakai Nama Samaran/Inisial)</label>
                         <input type="text" id="nama" required class="w-full px-4 py-3 border border-gray-200 rounded-xl focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 transition-all outline-none" placeholder="Contoh: Rahasia / Anonim">
@@ -211,7 +209,7 @@
                         </label>
                     </div>
 
-                    <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-4 rounded-xl transition-all shadow-md hover:shadow-indigo-100 flex items-center justify-center gap-2">
+                    <button type="submit" id="btnSubmit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-4 rounded-xl transition-all shadow-md flex items-center justify-center gap-2">
                         <i class="fa-solid fa-paper-plane text-sm"></i> Kirim & Atur Jadwal Sesi
                     </button>
                 </form>
@@ -242,7 +240,7 @@
                     </button>
                     <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
                         <div class="px-6 pb-5 text-sm sm:text-base text-gray-600 leading-relaxed border-t border-gray-200/50 pt-3">
-                            Setelah mengirim formulir pendaftaran, tim administrasi kami akan mengirimkan tautan undangan privat ruang obrolan obrolan (Room WhatsApp atau Link Google Meet) khusus langsung ke nomor kontak tujuan Anda. Anda tinggal mengeklik tautan tersebut sesuai waktu janji temu yang disepakati.
+                            Setelah mengirim formulir pendaftaran, data masuk ke Google Sheets kami. Kemudian tim administrasi akan langsung mengirimkan tautan undangan privat ruang obrolan (WhatsApp / Google Meet) khusus ke nomor kontak Anda.
                         </div>
                     </div>
                 </div>
@@ -265,12 +263,61 @@
     </footer>
 
     <script>
-        // Logika Interaktif FAQ Akordion (Buka Tutup)
+        // Logika Mengirim Data Formulir Langsung ke Google Sheets
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            // Elemen tombol agar bisa diganti statusnya menjadi loading
+            const btnSubmit = document.getElementById('btnSubmit');
+            const originalButtonText = btnSubmit.innerHTML;
+            
+            // Ambil isi value input komponen form
+            const nama = document.getElementById('nama').value;
+            const whatsapp = document.getElementById('whatsapp').value;
+            const metode = document.getElementById('metode').value;
+            const keluhan = document.getElementById('keluhan').value || "Tidak ada keluhan tertulis";
+
+            // Tempelkan URL Aplikasi Web Apps Script kamu yang disalin di antara tanda petik di bawah ini:
+            const URL_SCRIPT = "MASUKKAN_URL_WEB_APP_APPS_SCRIPT_DI_SINI";
+
+            if (URL_SCRIPT === "MASUKKAN_URL_WEB_APP_APPS_SCRIPT_DI_SINI") {
+                alert("Pemberitahuan Sistem:\nData form belum dikirim karena Anda belum memasukkan URL Web App Apps Script di dalam kode baris ke-246.");
+                return;
+            }
+
+            // Ubah tombol jadi loading state agar user tidak klik berkali-kali
+            btnSubmit.disabled = true;
+            btnSubmit.innerHTML = `<i class="fa-solid fa-spinner animate-spin"></i> Memproses Pengiriman...`;
+
+            // Proses Fetch Data Mengirim ke Google Sheet secara Latar Belakang
+            fetch(URL_SCRIPT, {
+                method: "POST",
+                mode: "no-cors", // Mencegah eror CORS antar domain lokal
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({ nama, whatsapp, metode, keluhan })
+            })
+            .then(() => {
+                alert(`Pendaftaran Berhasil!\n\nHalo ${nama}, data pengajuan sesi Anda sudah sukses masuk ke lembar basis data admin kami. Kami akan segera menghubungi nomor ${whatsapp} Anda.`);
+                document.getElementById('formKonseling').reset();
+            })
+            .catch(error => {
+                alert("Terjadi gangguan transmisi data. Silakan periksa koneksi internet Anda.");
+                console.error("Error Detail:", error);
+            })
+            .finally(() => {
+                // Kembalikan tombol ke tampilan semula
+                btnSubmit.disabled = false;
+                btnSubmit.innerHTML = originalButtonText;
+            });
+        }
+
+        // Fungsi kontrol animasi buka tutup panel FAQ Accordion
         function toggleFaq(button) {
             const content = button.nextElementSibling;
             const icon = button.querySelector('.fa-chevron-down');
             
-            // Tutup semua faq lainnya terlebih dahulu untuk estetika rapi
             document.querySelectorAll('#faq .max-h-0').forEach(el => {
                 if(el !== content) {
                     el.style.maxHeight = null;
@@ -285,18 +332,6 @@
                 content.style.maxHeight = content.scrollHeight + "px";
                 icon.style.transform = 'rotate(180deg)';
             }
-        }
-
-        // Logika Submit Form Simulasi Pengiriman Data
-        function handleFormSubmit(event) {
-            event.preventDefault();
-            const name = document.getElementById('nama').value;
-            const method = document.getElementById('metode').value;
-            
-            alert(`Terima kasih, ${name}! Pendaftaran Anda telah tercatat ke dalam sistem dengan pilihan metode: ${method}. Tim admin kami akan segera memverifikasi data dan menghubungi Anda melalui WhatsApp dalam kurun waktu maks 1x24 jam.`);
-            
-            // Reset form otomatis setelah klik oke
-            event.target.reset();
         }
     </script>
 </body>
